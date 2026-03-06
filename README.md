@@ -31,7 +31,8 @@ Một ứng dụng máy tính đơn giản dành cho Android được viết b�
 
 | Màn hình chính |
 | :---: |
-| ![Main Screen](https://via.placeholder.com/300x600?text=Calculator+App) |
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/3b4d1db6-a1e1-4df9-b605-5ed44ad7fe6d" />
+
 
 ## 📝 Giấy phép
 Dự án này được cấp phép theo [MIT License](LICENSE).
